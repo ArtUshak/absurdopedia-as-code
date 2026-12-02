@@ -285,7 +285,7 @@
       tags: [install, update_settings]
     - name: Upload do_maintenance
       ansible.builtin.template:
-        src: templates/do_maintenance
+        src: templates/do_maintenance.j2
         dest: "{{ target_directory }}/do_maintenance"
         mode: "764"
       tags: [install, update_settings]
